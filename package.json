@@ -1,0 +1,16 @@
+{
+  "dependencies": {
+    "@openrouter/ai-sdk-provider": "^1.1.2",
+    "ai": "^5.0.12",
+    "zod": "^4.0.17"
+  },
+  "name": "test-openrouter-ai-sdk",
+  "module": "index.ts",
+  "type": "module",
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5.0.0"
+  }
+}
